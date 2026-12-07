@@ -14,7 +14,7 @@ jobs:
     - uses: actions/checkout@v4
 
     - name: Build
-      run: clang++ -std=c++20 src/*.cpp -o yarc
+      run: clang++ -std=c++20 brainfuck/*.cpp -o yarc
 
     - name: Test
       run: ./yarc --test
