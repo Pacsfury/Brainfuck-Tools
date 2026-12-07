@@ -1,4 +1,4 @@
-#include "../include/argc.hpp"
+#include "argc.hpp"
 
 ArgsContext::ArgsContext(int argc, char* argv[]) {
     if (argv != nullptr && argc > 0) {

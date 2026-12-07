@@ -1,7 +1,7 @@
 #include <iostream>
 #include <fstream>
 #include <string>
-#include "../include/transpiler.hpp"
+#include "transpiler.hpp"
 
 void transpile(std::string language, std::string code) {
 

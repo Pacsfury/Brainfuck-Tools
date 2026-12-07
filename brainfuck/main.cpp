@@ -3,9 +3,9 @@
 #include <string>
 #include <fstream>
 #include <sstream>
-#include "../include/argc.hpp"
-#include "../include/compiler.hpp"
-#include "../include/transpiler.hpp"
+#include "argc.hpp"
+#include "compiler.hpp"
+#include "transpiler.hpp"
 
 int main(int argc, char* argv[]) {
     ArgsContext args(argc, argv);

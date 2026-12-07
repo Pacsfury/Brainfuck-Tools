@@ -1,7 +1,7 @@
 #include <string>
 #include <iostream>
 #include <cstdint>
-#include "../include/compiler.hpp"
+#include "compiler.hpp"
 
 size_t ptr = 0;
 uint8_t memory[30000] = {0};
