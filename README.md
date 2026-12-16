@@ -2,6 +2,10 @@
 
 > I'm planning to add support for **Forth**, **Joy**, **Lua 5.1**, **TCL** and other **real but simple** programming languages, changing the repo to **PacsFury's Compiler Collection** (PFCC). This repo will be renamed once a second compiler is added.
 
+## Currently supported languages
+* Brainfuck
+* More coming soon 
+
 ## Contributing
 
 Contributions make the open-source community an amazing place! If you want to add a new transpilation target, a memory visualizer, a new language support, or a benchmark tool, your help is welcomed.
